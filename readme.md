@@ -26,7 +26,7 @@
 <li>Libraries/Tools</li>
     
 - [ViteJS](https://vitejs.dev/)
-- [React Icons](https://react-icons.github.io/react-icons")
+- [React Icons](https://react-icons.github.io/react-icons)
 - [Framer](https://www.framer.com/)
 - [React Lottie](https://www.npmjs.com/package/react-lottie)
 - [Meraki UI](https://merakiui.com/components/)
@@ -101,7 +101,7 @@ The LinkedIn import is optional and will still require adding images and icons. 
 
 2. **Website title and icon**
 
-    - Go to [`index.html`](https://github.com/mittal-parth/personal-portfolio/blob/main/index.html) and change the [`title`](https://github.com/mittal-parth/personal-portfolio/blob/main/index.html#L7") to your name.
+    - Go to [`index.html`](https://github.com/mittal-parth/personal-portfolio/blob/main/index.html) and change the [`title`](https://github.com/mittal-parth/personal-portfolio/blob/main/index.html#L7) to your name.
     - Also, change the link to the title [icon](https://github.com/mittal-parth/personal-portfolio/blob/main/index.html#L5)
 
 3. **Assets**
